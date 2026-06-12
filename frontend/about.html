@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.png">
+  <meta name="theme-color" content="#f97316">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Wend Answers Today">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Wend Answers Today">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="alternate" hreflang="en" href="https://wendanswerstoday.online/about">
+  <link rel="alternate" hreflang="x-default" href="https://wendanswerstoday.online/about">
+  <title>About Wend Answers Today - Our Mission &amp; How We Verify Answers</title>
+  <meta name="description" content="Learn about Wend Answers Today - our mission, how we verify every LinkedIn Wend answer, our commitment to accuracy, and our independence from LinkedIn and Microsoft.">
+  <meta name="keywords" content="about wend answers today, wend answers verification, linkedin wend answer accuracy, wend answers about, wend puzzle answer site">
+  <link rel="canonical" href="https://wendanswerstoday.online/about">
+  <meta property="og:title" content="About Wend Answers Today - Our Mission &amp; How We Verify Answers">
+  <meta property="og:description" content="Learn about Wend Answers Today - our mission, how we verify every LinkedIn Wend answer, and our commitment to accuracy.">
+  <meta property="og:image" content="https://wendanswerstoday.online/wend-answers-og.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://wendanswerstoday.online/about">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About Wend Answers Today - Our Mission &amp; How We Verify Answers">
+  <meta name="twitter:description" content="Learn about Wend Answers Today - our mission, how we verify every LinkedIn Wend answer, and our commitment to accuracy.">
+  <meta name="twitter:image" content="https://wendanswerstoday.online/wend-answers-og.webp">
+  <link rel="stylesheet" href="/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Wend Answers Today",
+      "url": "https://wendanswerstoday.online",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://wendanswerstoday.online/favicon.png"
+      },
+      "description": "Daily answers, word paths, and a full puzzle archive for the LinkedIn Wend word grid game.",
+      "foundingDate": "2025",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "availableLanguage": "English"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "name": "About Wend Answers Today",
+      "description": "Learn about Wend Answers Today - our mission, how we verify every LinkedIn Wend answer, and our commitment to accuracy.",
+      "url": "https://wendanswerstoday.online/about",
+      "mainEntity": {
+        "@type": "Organization",
+        "name": "Wend Answers Today",
+        "url": "https://wendanswerstoday.online",
+        "description": "An independent resource providing daily verified answers and word paths for the LinkedIn Wend word grid puzzle."
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://wendanswerstoday.online"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://wendanswerstoday.online/about"
+          }
+        ]
+      }
+    }
+  ]
+  </script>
+  <style>
+    /* About Page Specific Styles */
+    .about-section {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .about-block {
+      margin-bottom: 2.5rem;
+    }
+    .about-block:last-child {
+      margin-bottom: 0;
+    }
+    .about-block h2 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin: 0 0 0.75rem;
+    }
+    .about-block h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 1.25rem 0 0.5rem;
+    }
+    .about-block p {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin: 0 0 0.75rem;
+    }
+    .about-block ul {
+      padding-left: 1.25rem;
+      margin: 0.5rem 0;
+    }
+    .about-block li {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      margin-bottom: 0.35rem;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .value-card {
+      padding: 1.25rem;
+      background: var(--bg-gray);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--slate-200);
+    }
+    .value-card h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 0 0 0.35rem;
+    }
+    .value-card p {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    .verification-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .verification-step {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      padding: 1rem;
+      background: var(--bg-white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--slate-200);
+      box-shadow: var(--shadow-sm);
+    }
+    .verification-step-num {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary-500), var(--primary-600));
+      color: white;
+      font-weight: 800;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .verification-step-text h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 0 0 0.2rem;
+    }
+    .verification-step-text p {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    .disclaimer-box {
+      padding: 1.5rem;
+      background: var(--primary-50);
+      border: 1px solid var(--primary-200);
+      border-radius: var(--radius-md);
+      margin-top: 1rem;
+    }
+    .disclaimer-box h3 {
+      color: var(--primary-700);
+      margin: 0 0 0.5rem;
+      font-size: 1rem;
+    }
+    .disclaimer-box p {
+      font-size: 0.9rem;
+      color: var(--primary-800);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    @media (max-width: 640px) {
+      .values-grid {
+        grid-template-columns: 1fr;
+      }
+      .verification-step {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div style="display:flex; flex-direction:column; min-height:100vh;">
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="site-logo" aria-label="Wend Answers Today - Home">
+          <span class="logo-icon" aria-hidden="true">W</span>
+          <span class="logo-text">Wend Answers</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="/">Home</a>
+          <a href="/today">Today's Answer</a>
+          <a href="/archive">Archive</a>
+          <a href="/how-to-play">How to Play</a>
+          <a href="/about" class="active" aria-current="page">About</a>
+          <a href="/today" class="nav-cta">Get Answer</a>
+        </nav>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobile-menu">
+        <a href="/">Home</a>
+        <a href="/today">Today's Answer</a>
+        <a href="/archive">Archive</a>
+        <a href="/how-to-play">How to Play</a>
+        <a href="/about">About</a>
+        <a href="/today" style="color: var(--accent-600); font-weight: 600;">Get Answer</a>
+      </div>
+    </header>
+
+    <main class="page-content" id="main-content">
+      <!-- PAGE HERO -->
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <span class="separator" aria-hidden="true">&rsaquo;</span>
+            <span aria-current="page">About</span>
+          </nav>
+          <h1>About Wend Answers Today</h1>
+          <p>We're an independent resource dedicated to providing accurate, verified LinkedIn Wend answers every single day.</p>
+        </div>
+      </section>
+
+      <!-- ABOUT CONTENT -->
+      <section class="section section-white" aria-labelledby="about-mission-heading">
+        <div class="container">
+          <div class="about-section">
+            <div class="about-block">
+              <h2 id="about-mission-heading">Our Mission</h2>
+              <p>Wend Answers Today exists to help LinkedIn Wend players who are stuck, curious, or just want to verify their solutions. We believe that seeing the <strong>complete word path</strong> &mdash; not just the word itself &mdash; is essential to understanding the puzzle. That's why every answer we publish includes the full grid visualization with color-coded paths and cell-by-cell explanations.</p>
+              <p>We update our site every day, without fail. When you visit, you'll find today's answer verified and ready, plus a full archive of every past puzzle going back to our launch.</p>
+            </div>
+
+            <div class="about-block">
+              <h2>How We Verify Answers</h2>
+              <p>Accuracy is our top priority. Here's the process every answer goes through before it appears on this site:</p>
+              <div class="verification-steps">
+                <div class="verification-step">
+                  <div class="verification-step-num">1</div>
+                  <div class="verification-step-text">
+                    <h4>Solve the Puzzle</h4>
+                    <p>Our team solves each Wend puzzle on the official LinkedIn platform, completing the game the same way any player would.</p>
+                  </div>
+                </div>
+                <div class="verification-step">
+                  <div class="verification-step-num">2</div>
+                  <div class="verification-step-text">
+                    <h4>Capture the Grid Data</h4>
+                    <p>We record the exact grid layout, letter positions, blocked cells (holes), and the confirmed word paths from the completed game.</p>
+                  </div>
+                </div>
+                <div class="verification-step">
+                  <div class="verification-step-num">3</div>
+                  <div class="verification-step-text">
+                    <h4>Validate Paths</h4>
+                    <p>Each word path is validated to ensure every step moves to an adjacent cell. No skips, no invalid jumps, no reuse of cells within a word.</p>
+                  </div>
+                </div>
+                <div class="verification-step">
+                  <div class="verification-step-num">4</div>
+                  <div class="verification-step-text">
+                    <h4>Cross-Check</h4>
+                    <p>A second team member independently verifies the grid and word paths to catch any discrepancies before publication.</p>
+                  </div>
+                </div>
+                <div class="verification-step">
+                  <div class="verification-step-num">5</div>
+                  <div class="verification-step-text">
+                    <h4>Publish &amp; Monitor</h4>
+                    <p>Once verified, the answer is published. We monitor feedback and correct any reported errors within the hour.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-block">
+              <h2>Our Values</h2>
+              <div class="values-grid">
+                <div class="value-card">
+                  <h4>Accuracy First</h4>
+                  <p>Every answer is verified against the official game. We'd rather be late than wrong.</p>
+                </div>
+                <div class="value-card">
+                  <h4>Free Forever</h4>
+                  <p>No paywalls, no sign-ups, no subscriptions. Wend answers should be accessible to everyone.</p>
+                </div>
+                <div class="value-card">
+                  <h4>Spoiler-Safe</h4>
+                  <p>Answers stay hidden behind a reveal button so you can browse without accidentally seeing solutions.</p>
+                </div>
+                <div class="value-card">
+                  <h4>Complete Paths</h4>
+                  <p>We don't just list the words. We show the exact path each word takes through the grid.</p>
+                </div>
+                <div class="value-card">
+                  <h4>Daily Reliability</h4>
+                  <p>We haven't missed a day since launch. You can count on us to have today's answer ready.</p>
+                </div>
+                <div class="value-card">
+                  <h4>Community Driven</h4>
+                  <p>We listen to feedback and fix errors quickly. Our users help us stay accurate and improve.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-block">
+              <h2>Disclaimer</h2>
+              <div class="disclaimer-box">
+                <h3>Independent Resource &mdash; Not Affiliated with LinkedIn or Microsoft</h3>
+                <p>Wend Answers Today is an independent, fan-run website. We are <strong>not affiliated with, endorsed by, or connected to</strong> LinkedIn Corporation, Microsoft Corporation, or any of their subsidiaries. LinkedIn Wend is a product of LinkedIn Corporation. All trademarks and game content belong to their respective owners. This site exists solely to provide helpful information for players of the Wend game.</p>
+              </div>
+            </div>
+
+            <div class="about-block">
+              <h2>Get in Touch</h2>
+              <p>Found an error in one of our answers? Have a suggestion for how we can improve? We'd love to hear from you. You can reach us through the social links in the footer below, and we'll respond as quickly as we can.</p>
+              <p>If you're looking for today's answer, head to the <a href="/today">Today's Wend Answer</a> page. For past puzzles, browse our <a href="/archive">complete archive</a>. New to Wend? Check out our <a href="/how-to-play">How to Play</a> guide.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEO CONTENT -->
+      <section class="section section-gray seo-content-section" aria-labelledby="seo-heading">
+        <div class="container">
+          <div class="seo-content-grid">
+            <div class="seo-content-main">
+              <h2 id="seo-heading">Why Trust Wend Answers Today?</h2>
+              <p>There are several Wend answer sites out there, but <strong>Wend Answers Today</strong> is built with a different standard. We don't just post the words and call it done. Every answer includes the full grid visualization with <strong>color-coded word paths</strong>, so you can see exactly how each word connects through the grid.</p>
+              <p>Our verification process ensures accuracy. Each puzzle is solved on the official LinkedIn platform, and the grid data is captured directly from the completed game. A second team member cross-checks every word path before we publish, and we correct any reported errors within the hour.</p>
+              <h3>What Sets Us Apart</h3>
+              <p>Most Wend answer sites give you the word list and nothing else. We provide the <strong>complete solution</strong>: the solved grid, every word's path traced cell by cell with coordinates, color-coded visualizations, and detailed explanations. It's the difference between knowing the answer and understanding it.</p>
+              <h3>Our Commitment to Independence</h3>
+              <p>We are not affiliated with LinkedIn or Microsoft. This independence means we can be transparent about our process and honest about any mistakes. We have no commercial relationship with the game's creators &mdash; we're simply players who want to help other players.</p>
+            </div>
+            <aside class="seo-content-sidebar">
+              <div class="sidebar-card">
+                <h3>Quick Access</h3>
+                <div style="display:flex; flex-direction:column; gap:0.4rem;">
+                  <a href="/today" class="btn btn-secondary btn-sm">Today's Wend Answer</a>
+                  <a href="/archive" class="btn btn-secondary btn-sm">Wend Archive</a>
+                  <a href="/how-to-play" class="btn btn-secondary btn-sm">How to Play</a>
+                </div>
+              </div>
+              <div class="sidebar-card mt-2">
+                <h3>Our Promise</h3>
+                <ul>
+                  <li>100% verified daily answers</li>
+                  <li>Full grid visualization</li>
+                  <li>Color-coded word paths</li>
+                  <li>Updated every day without fail</li>
+                  <li>Free, no sign-up required</li>
+                  <li>Errors fixed within the hour</li>
+                  <li>Independent and transparent</li>
+                </ul>
+              </div>
+              <div class="sidebar-card mt-2">
+                <h3>Independent Site</h3>
+                <p style="font-size:0.82rem; color:var(--text-secondary); margin:0;">Not affiliated with, endorsed by, or connected to LinkedIn or Microsoft.</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <h3>Wend Answers Today</h3>
+            <p>Daily LinkedIn Wend answers with color-coded word paths and grid visualizations. Updated every afternoon.</p>
+            <div class="footer-social">
+              <a href="https://twitter.com/intent/tweet?url=https://wendanswerstoday.online" target="_blank" rel="noopener noreferrer" aria-label="Share on Twitter">
+                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"></path></svg>
+              </a>
+              <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://wendanswerstoday.online" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn">
+                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <a href="/">Home</a>
+            <a href="/today">Today's Answer</a>
+            <a href="/archive">Puzzle Archive</a>
+          </div>
+          <div class="footer-section">
+            <h4>Resources</h4>
+            <a href="/how-to-play">How to Play</a>
+            <a href="/about">About</a>
+            <a href="/privacy">Privacy Policy</a>
+          </div>
+          <div class="footer-section">
+            <h4>Site</h4>
+            <a href="/sitemap.xml">Sitemap</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Wend Answers Today. Not affiliated with LinkedIn or Microsoft.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

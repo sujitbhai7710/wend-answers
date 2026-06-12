@@ -1,0 +1,7 @@
+name = "wend-answers"
+compatibility_date = "2024-12-01"
+pages_build_output_dir = "frontend"
+
+[[services]]
+binding = "API_WORKER"
+service = "wend-answers-api"

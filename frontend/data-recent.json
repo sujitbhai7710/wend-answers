@@ -1,0 +1,144 @@
+{
+  "games": [
+    {
+      "date": "2026-06-9",
+      "puzzleNumber": 9,
+      "gridRows": 6,
+      "gridCols": 6,
+      "words": [
+        {
+          "word": "STARK",
+          "color": "#e74c3c"
+        },
+        {
+          "word": "BRIDGE",
+          "color": "#9b59b6"
+        },
+        {
+          "word": "FLOAT",
+          "color": "#e67e22"
+        },
+        {
+          "word": "CROWN",
+          "color": "#3498db"
+        },
+        {
+          "word": "GLINT",
+          "color": "#27ae60"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-8",
+      "puzzleNumber": 8,
+      "gridRows": 6,
+      "gridCols": 6,
+      "words": [
+        {
+          "word": "STARK",
+          "color": "#e74c3c"
+        },
+        {
+          "word": "BRIDGE",
+          "color": "#9b59b6"
+        },
+        {
+          "word": "FLOAT",
+          "color": "#e67e22"
+        },
+        {
+          "word": "CROWN",
+          "color": "#3498db"
+        },
+        {
+          "word": "GLINT",
+          "color": "#27ae60"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-13",
+      "puzzleNumber": 1,
+      "gridRows": 6,
+      "gridCols": 6,
+      "words": [
+        {
+          "word": "HIP",
+          "color": "#27ae60"
+        },
+        {
+          "word": "WISH",
+          "color": "#9b59b6"
+        },
+        {
+          "word": "SHRIMP",
+          "color": "#e67e22"
+        },
+        {
+          "word": "HORIZON",
+          "color": "#3498db"
+        },
+        {
+          "word": "ALPHABET",
+          "color": "#e74c3c"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-12",
+      "puzzleNumber": 366,
+      "gridRows": 6,
+      "gridCols": 6,
+      "words": [
+        {
+          "word": "FLAME",
+          "color": "#e74c3c"
+        },
+        {
+          "word": "CROWN",
+          "color": "#9b59b6"
+        },
+        {
+          "word": "BITER",
+          "color": "#e67e22"
+        },
+        {
+          "word": "PLUMB",
+          "color": "#3498db"
+        },
+        {
+          "word": "GRIPED",
+          "color": "#27ae60"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-10",
+      "puzzleNumber": 10,
+      "gridRows": 6,
+      "gridCols": 6,
+      "words": [
+        {
+          "word": "STARK",
+          "color": "#e74c3c"
+        },
+        {
+          "word": "BRIDGE",
+          "color": "#9b59b6"
+        },
+        {
+          "word": "FLOAT",
+          "color": "#e67e22"
+        },
+        {
+          "word": "CROWN",
+          "color": "#3498db"
+        },
+        {
+          "word": "GLINT",
+          "color": "#27ae60"
+        }
+      ]
+    }
+  ]
+}

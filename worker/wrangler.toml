@@ -1,0 +1,14 @@
+name = "wend-answers-api"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "wend-answers-db"
+database_id = "839edfc9-15b0-4523-acfe-3ff86ecd2680"
+
+[triggers]
+crons = ["1 8 * * *"]  # 1:31 PM IST = 08:01 UTC
+
+[vars]
+ENVIRONMENT = "production"
